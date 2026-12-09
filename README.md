@@ -4,3 +4,4 @@
 
 ## Установка зависимостей
 `pip install pillow matplotlib numpy pandas ipywidgets`
+Экспериментальная ветка experiment для проверки PR
